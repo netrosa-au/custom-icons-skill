@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "web-development",
+    "group": "service",
+    "title": "Web development"
+  },
+  {
+    "slug": "crm-implementation",
+    "group": "service",
+    "title": "CRM implementation"
+  },
+  {
+    "slug": "custom-applications",
+    "group": "service",
+    "title": "Custom applications"
+  },
+  {
+    "slug": "digital-marketing",
+    "group": "service",
+    "title": "Digital marketing"
+  },
+  {
+    "slug": "it-support",
+    "group": "service",
+    "title": "IT support"
+  },
+  {
+    "slug": "renewable-energy",
+    "group": "industry",
+    "title": "Renewable energy"
+  },
+  {
+    "slug": "healthcare",
+    "group": "industry",
+    "title": "Healthcare"
+  },
+  {
+    "slug": "trades-field-services",
+    "group": "industry",
+    "title": "Trades & field services"
+  },
+  {
+    "slug": "insurance",
+    "group": "industry",
+    "title": "Insurance"
+  },
+  {
+    "slug": "about-us",
+    "group": "about",
+    "title": "About us"
+  },
+  {
+    "slug": "our-team",
+    "group": "about",
+    "title": "Our team"
+  },
+  {
+    "slug": "our-process",
+    "group": "about",
+    "title": "Our process"
+  },
+  {
+    "slug": "contact",
+    "group": "about",
+    "title": "Contact"
+  }
+]
